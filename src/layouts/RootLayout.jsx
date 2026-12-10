@@ -1,15 +1,19 @@
 // import React from 'react';
-import { Outlet } from 'react-router';
+import { Outlet, useNavigation } from 'react-router';
 import NavBar from '../pages/shared/NavBar';
 import Footer from '../pages/shared/Footer';
+import Loading from '../pages/Loading/Loading';
 
 const RootLayout = () => {
+    const {state} = useNavigation();
     return (
+      <div>
+        <NavBar></NavBar>
         <div>
-            <NavBar></NavBar>
-            <Outlet></Outlet>
-            <Footer></Footer>
+          {state == "loading" ? <Loading></Loading> : <Outlet></Outlet>}
         </div>
+        <Footer></Footer>
+      </div>
     );
 };
 

@@ -3,7 +3,7 @@ import useAuth from "./useAuth";
 // import React from 'react';
 
 const axiosInstance = axios.create({
-  baseURL: "http://localhost:3000",
+  baseURL: "https://gatherly-server-site.vercel.app",
 });
 
 const useAxiosSecure = () => {
@@ -14,20 +14,23 @@ const useAxiosSecure = () => {
     return config;
   });
   //response interseptor
-  axiosInstance.interceptors.response.use(response =>{
-    return response;
-  }, (error)=>{
-    if(error.status === 401 || error.status === 403){
+  axiosInstance.interceptors.response.use(
+    (response) => {
+      return response;
+    },
+    (error) => {
+      if (error.status === 401 || error.status === 403) {
         signOutUser()
-        .then(()=>{
-            console.log('sign out user for 401 status code');
-        })
-        .catch(error =>{
+          .then(() => {
+            console.log("sign out user for 401 status code");
+          })
+          .catch((error) => {
             console.log(error);
-        });
-    }
-    return Promise.reject(error);
-  })
+          });
+      }
+      return Promise.reject(error);
+    },
+  );
 
   return axiosInstance;
 };

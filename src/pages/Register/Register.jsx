@@ -3,6 +3,7 @@
 import { use } from "react";
 import { AuthContext } from "../../context/AuthContext/AuthContext";
 import { Link, useLocation, useNavigate } from "react-router";
+import candleDinner from "../../../public/Warm-Candlelit-Dinner-Toast-1.png"
 
 const Register = () => {
 
@@ -38,7 +39,7 @@ const Register = () => {
       className="hero bg-base-200 bg-top md:bg-cover sm:bg-contain bg-no-repeat min-h-screen"
       style={{
         backgroundImage:
-          "url('https://i.ibb.co/XkdQNNzy/Warm-Candlelit-Dinner-Toast-1.png')",
+          `url(${candleDinner})`,
       }}
     >
       <div className="hero-content mb-20 flex-col lg:flex-row-reverse">

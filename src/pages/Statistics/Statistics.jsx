@@ -19,7 +19,7 @@ const Statistics = () => {
             <div>
               <img
                 className="w-15"
-                src="https://i.ibb.co/n80tqVsx/event.png"
+                src="https://i.postimg.cc/C5Rv0TGn/event.png"
                 alt=""
               />
             </div>
@@ -52,7 +52,7 @@ const Statistics = () => {
             <div>
               <img
                 className="w-15"
-                src="https://i.ibb.co/7JMkTKx8/stars.png"
+                src="https://i.postimg.cc/brR14m55/stars.png"
                 alt=""
               />
             </div>
@@ -85,7 +85,7 @@ const Statistics = () => {
             <div>
               <img
                 className="w-15"
-                src="https://i.ibb.co/WNnNNxqB/wedding.png"
+                src="https://i.postimg.cc/cLRF0cn6/wedding.png"
                 alt=""
               />
             </div>
@@ -118,7 +118,7 @@ const Statistics = () => {
             <div>
               <img
                 className="w-15"
-                src="https://i.ibb.co/Txq9wqKM/customer-review.png"
+                src="https://i.postimg.cc/ZRdcsF49/customer-review.png"
                 alt=""
               />
             </div>

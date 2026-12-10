@@ -7,28 +7,29 @@ gsap.registerPlugin(ScrollTrigger, useGSAP);
 
 const slidesData = [
   {
-    image: "https://i.ibb.co/2pWFPyd/Golden-Hour-Mountain-Lake-Ride.png",
+    image: "https://i.postimg.cc/66FwF9KC/Golden-Hour-Mountain-Lake-Ride.png",
     title: "Places",
   },
   {
-    image: "https://i.ibb.co/VdjbKJK/Golden-Hour-Garden-Friends-Selfie.png",
+    image:
+      "https://i.postimg.cc/9M4KB7Dr/Golden-Hour-Garden-Friends-Selfie.png",
     title: "With Friends",
   },
   {
-    image: "https://i.ibb.co/KpFHPjcR/Golden-Horizon-Wanderer.png",
+    image: "https://i.postimg.cc/pXNbqqQc/Golden-Horizon-Wanderer.png",
     title: "Anywhere",
   },
   {
-    image: "https://i.ibb.co/7tcZXRd6/Elegant-Networking-Reception.png",
+    image: "https://i.postimg.cc/FsFg5QxF/Elegant-Networking-Reception.png",
     title: "Formal Events",
   },
   {
     image:
-      "https://i.ibb.co/ZpVTMwq3/Sunlit-Backyard-Taco-Feast-with-Friends.png",
+      "https://i.postimg.cc/sDKmv22b/Sunlit-Backyard-Taco-Feast-with-Friends.png",
     title: "With Unlimited Food",
   },
   {
-    image: "https://i.ibb.co/jP3LNWST/Golden-Hour-Confetti-Celebration.png",
+    image: "https://i.postimg.cc/Hngz7c5K/Golden-Hour-Confetti-Celebration.png",
     title: "Celebrate More",
   },
 ];

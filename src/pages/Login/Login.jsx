@@ -3,6 +3,7 @@
 import { use } from "react";
 import { Link, useLocation, useNavigate } from "react-router";
 import { AuthContext } from "../../context/AuthContext/AuthContext";
+import loginImage from "../../../public/Warm-Caf-Networking-Greeting.png"
 
 const Login = () => {
   const { userSignIn, signInWithGoogle } = use(AuthContext);
@@ -44,7 +45,7 @@ const Login = () => {
       className="hero bg-base-200 bg-bottom  md:bg-cover sm:bg-contain bg-no-repeat min-h-screen"
       style={{
         backgroundImage:
-          "url('https://i.ibb.co/cKnbD2F2/Warm-Caf-Networking-Greeting.png')",
+          `url(${loginImage})`,
       }}
     >
       <div className="hero-content  mb-20 flex-col lg:flex-row-reverse">

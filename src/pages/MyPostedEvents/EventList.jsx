@@ -7,7 +7,7 @@ import Swal from "sweetalert2";
 const EventList = ({ eventsCreatedBy }) => {
   const events = use(eventsCreatedBy);
   // console.log(events);
-  const handleDelete = (_id) =>{
+  const handleDelete = (_id) => {
     // console.log(_id);
 
     Swal.fire({
@@ -19,15 +19,14 @@ const EventList = ({ eventsCreatedBy }) => {
       cancelButtonColor: "#d33",
       confirmButtonText: "Yes, delete it!",
     }).then((result) => {
-      
-      if (result.isConfirmed){
-        fetch(`http://localhost:3000/events/${_id}`, {
+      if (result.isConfirmed) {
+        fetch(`https://gatherly-server-site.vercel.app/events/${_id}`, {
           method: "DELETE",
         })
           .then((res) => res.json())
           .then((data) => {
             // console.log("after delete", data);
-            if(data.deletedCount){
+            if (data.deletedCount) {
               Swal.fire({
                 title: "Deleted!",
                 text: "Your event has been deleted.",
@@ -35,12 +34,9 @@ const EventList = ({ eventsCreatedBy }) => {
               });
             }
           });
-        
       }
-        
     });
-
-  }
+  };
   return (
     <div className="h-screen">
       <div className="overflow-x-auto mx-3 xl:mx-96 rounded-box border border-base-content/5 bg-base-100">
@@ -69,7 +65,10 @@ const EventList = ({ eventsCreatedBy }) => {
                         <MdModeEdit size={23} />
                       </Link>
                     </div>
-                    <div onClick={() => handleDelete(event._id)} className="btn bg-gray-700">
+                    <div
+                      onClick={() => handleDelete(event._id)}
+                      className="btn bg-gray-700"
+                    >
                       <MdOutlineDelete size={23} />
                     </div>
                   </div>

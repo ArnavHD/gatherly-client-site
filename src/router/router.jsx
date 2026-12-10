@@ -27,7 +27,7 @@ const router = createBrowserRouter([
       {
         index: true,
         Component: Home,
-        loader: () => fetch("http://localhost:3000/events"),
+        loader: () => fetch("https://gatherly-server-site.vercel.app/events"),
         hydrateFallbackElement: <Loading></Loading>,
       },
       {
@@ -62,7 +62,9 @@ const router = createBrowserRouter([
           </PrivateRouts>
         ),
         loader: ({ params }) =>
-          fetch(`http://localhost:3000/applications/event/${params.event_id}`),
+          fetch(
+            `https://gatherly-server-site.vercel.app/applications/event/${params.event_id}`,
+          ),
         hydrateFallbackElement: <Loading></Loading>,
       },
       {
@@ -81,7 +83,7 @@ const router = createBrowserRouter([
           </PrivateRouts>
         ),
         loader: ({ params }) =>
-          fetch(`http://localhost:3000/events/${params.id}`),
+          fetch(`https://gatherly-server-site.vercel.app/events/${params.id}`),
         hydrateFallbackElement: <Loading></Loading>,
       },
       {
@@ -106,7 +108,7 @@ const router = createBrowserRouter([
       {
         index: true,
         Component: AllEventsContainer,
-        loader: () => fetch("http://localhost:3000/events"),
+        loader: () => fetch("https://gatherly-server-site.vercel.app/events"),
         hydrateFallbackElement: <Loading></Loading>,
       },
       {
@@ -117,7 +119,7 @@ const router = createBrowserRouter([
           </PrivateRouts>
         ),
         loader: ({ params }) =>
-          fetch(`http://localhost:3000/events/${params.id}`),
+          fetch(`https://gatherly-server-site.vercel.app/events/${params.id}`),
         hydrateFallbackElement: <Loading></Loading>,
       },
       {

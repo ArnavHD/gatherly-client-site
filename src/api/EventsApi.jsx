@@ -1,7 +1,10 @@
-export const eventsCreatedBy = (email, accessToken) =>{
-    return fetch(`http://localhost:3000/my-events?email=${email}`, {
+export const eventsCreatedBy = (email, accessToken) => {
+  return fetch(
+    `https://gatherly-server-site.vercel.app/my-events?email=${email}`,
+    {
       headers: {
         authorization: `Bearer ${accessToken}`,
       },
-    }).then((res) => res.json());
-}
+    },
+  ).then((res) => res.json());
+};

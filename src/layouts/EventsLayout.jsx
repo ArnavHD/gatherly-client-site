@@ -2,17 +2,20 @@
 import NavBar from '../pages/shared/NavBar';
 import Footer from '../pages/shared/Footer';
 // import AllEvents from '../pages/Events/AllEvents';
-import { Outlet } from 'react-router';
+import { Outlet, useNavigation } from 'react-router';
+import Loading from '../pages/Loading/Loading';
 
 const EventsLayout = () => {
 
-    // const events = useLoaderData();
+    const {state} = useNavigation();
 
     return (
       <div>
         <NavBar></NavBar>
         {/* <AllEvents events={events}></AllEvents> */}
-        <Outlet></Outlet>
+        <div>
+          {state == "loading" ? <Loading></Loading> : <Outlet></Outlet>}
+        </div>
         <Footer></Footer>
       </div>
     );

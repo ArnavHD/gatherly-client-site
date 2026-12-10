@@ -1,14 +1,16 @@
 // import React from 'react';
 
 import Snowfall from "react-snowfall";
+import snowyFord from "../../../public/Snowy-Fjord-City-at-Blue-Hour-1.png"
+import pumkin from "../../../public/Enchanted-Pumpkin-Patch-Glow.png"
+import diwali from "../../../public/Joyful-Diwali-Sparklers-with-Siblings.png"
 
 const Banner = () => {
     return (
       <div
         className="relative h-screen md:bg-cover sm:bg-contain lg:bg-bottom"
         style={{
-          backgroundImage:
-            "url('https://i.ibb.co/dqmTwxV/Snowy-Fjord-City-at-Blue-Hour-1.png')",
+          backgroundImage: `url(${snowyFord})`,
         }}
       >
         <Snowfall
@@ -31,7 +33,7 @@ const Banner = () => {
         <div className="flex flex-col md:flex-row justify-center relative h-screen justify-items-center items-center z-10">
           <div>
             <img
-              src="https://i.ibb.co/ZpxcW4zy/Enchanted-Pumpkin-Patch-Glow.png"
+              src={pumkin}
               className="hidden md:block lg:w-70 rounded-xl border-2 translate-y-40 md:translate-y-8 translate-x-12 rotate-25"
               alt=""
             />
@@ -47,14 +49,14 @@ const Banner = () => {
           <div className="flex md:hidden gap-2 mx-2">
             <div>
               <img
-                src="https://i.ibb.co/ZpxcW4zy/Enchanted-Pumpkin-Patch-Glow.png"
+                src={pumkin}
                 alt=""
                 className="w-40 rounded-xl -translate-y-5"
               />
             </div>
             <div>
               <img
-                src="https://i.ibb.co/8LkQVBf1/Joyful-Diwali-Sparklers-with-Siblings.png"
+                src={diwali}
                 alt=""
                 className="w-40 rounded-xl translate-y-10"
               />
@@ -62,7 +64,7 @@ const Banner = () => {
           </div>
           <div>
             <img
-              src="https://i.ibb.co/8LkQVBf1/Joyful-Diwali-Sparklers-with-Siblings.png"
+              src={diwali}
               className="hidden md:block lg:w-70 rounded-xl border-2 -rotate-20 -translate-y-40 -translate-x-8 md:-translate-y-15 md:-translate-x-10"
               alt=""
             />

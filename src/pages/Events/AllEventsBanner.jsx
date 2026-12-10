@@ -9,7 +9,7 @@ const AllEventsBanner = () => {
       className="relative h-[70vh] bg-no-repeat bg-center bg-cover"
       style={{
         backgroundImage:
-          "url('https://i.ibb.co/HDCDNgn2/Twilight-Lantern-Lit-Outdoor-Dinner.png')",
+          "url('https://i.postimg.cc/kgCW7PCk/Twilight-Lantern-Lit-Outdoor-Dinner.png')",
       }}
     >
       <div className="absolute inset-0 bg-black/50 z-10"></div>

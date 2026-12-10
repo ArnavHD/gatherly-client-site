@@ -12,12 +12,12 @@ import "swiper/css/navigation";
 import "swiper/css/pagination";
 
 const images = [
-  "https://i.ibb.co/hRKwtR8m/Purple-Festival-Crowd-Silhouettes.png",
-  "https://i.ibb.co/RpSFxtMj/Community-Volunteers-Sorting-Supplies.png",
-  "https://i.ibb.co/XxBhx5wJ/Instructor-Presenting-Python-Code-Workshop.png",
-  "https://i.ibb.co/q3KYwLTx/Golden-Hour-Mountain-Hikers.png",
-  "https://i.ibb.co/YFckQYjX/Volleyball-Spike-Over-the-Net.png",
-  "https://i.ibb.co/yBYkfsNG/Laughter-Around-a-Warmly-Lit-Table.png",
+  "https://i.postimg.cc/g2TPyNnj/Purple-Festival-Crowd-Silhouettes.png",
+  "https://i.postimg.cc/pTwWQxXG/Community-Volunteers-Sorting-Supplies.png",
+  "https://i.postimg.cc/VN5m35Jp/Instructor-Presenting-Python-Code-Workshop.png",
+  "https://i.postimg.cc/G3DhLBX2/Golden-Hour-Mountain-Hikers.png",
+  "https://i.postimg.cc/zBnMM1Fx/Volleyball-Spike-Over-the-Net.png",
+  "https://i.postimg.cc/L6yWGDjg/Laughter-Around-a-Warmly-Lit-Table.png",
 ];
 
 
